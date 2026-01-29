@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Get in touch with me for work inquiries."
+    />
+    <title>Contact</title>
+  </head>
+  <body>
+    <header>
+      <div><strong>Your Name</strong></div>
+      <nav>
+        <ul>
+          <li><a href="Homepaage.html">Home</a></li>
+          <li><a href="Projects.html">Projects</a></li>
+          <li><a href="Articles.html">Articles</a></li>
+          <li><a href="Contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <hr />
+    <main>
+      <h1>Contact Me</h1>
+      <p>Fill out the form below to send me a message</p>
+
+      <form action="/sumbit-form-url" method="post">
+        <div>
+          <label for="Name">Name:</label><br />
+          <input
+            type="text"
+            id="name"
+            name="name"
+            required
+            placeholder="John doe"
+          />
+          <br />
+        </div>
+        <div>
+          <label for="email">Email:</label><br />
+          <input
+            type="text"
+            id="email"
+            name="email"
+            required
+            placeholder="example@gmail.com"
+          />
+          <br />
+        </div>
+        <div>
+          <label for="subject">Subject:</label><br />
+          <select id="subject" name="subject">
+            <option value="job">Job Opportunity</option>
+            <option value="freelance">Freelance Project</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <br />
+
+        <div>
+          <label for="message">Message:</label><br />
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            cols="40"
+            required
+          ></textarea>
+        </div>
+        <br />
+
+        <button type="submit">Send Message</button>
+      </form>
+      <hr />
+
+      <footer>
+        <p>&copy; all rights reserved 2025</p>
+      </footer>
+    </main>
+  </body>
+</html>
